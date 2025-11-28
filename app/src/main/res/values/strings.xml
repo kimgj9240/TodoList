@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TodoList</string>
+    <string name="btnAdd">할 일 추가</string>
+</resources>
